@@ -1,25 +1,27 @@
 # Voice Wheel
 
-**[Download for Windows x64 · ZIP · 3.22 MB](https://github.com/popka631-png/VoiceWheel/releases/download/v1.0.0/VoiceWheel-Windows-x64.zip)**  ·  [All releases](https://github.com/popka631-png/VoiceWheel/releases)  ·  [Русская версия](#русская-версия)
+**[Download for Windows x64 · ZIP · 3.30 MB](https://github.com/popka631-png/VoiceWheel/releases/download/v1.1.0/VoiceWheel-Windows-x64.zip)**  ·  [All releases](https://github.com/popka631-png/VoiceWheel/releases)  ·  [Русская версия](#русская-версия)
 
 Play sound clips in Discord without leaving your game. Hold **2** to open the wheel, tap **Tab** to switch wheels, point to a clip and release **2** to play it. You can set separate volumes for your headphones and your friends.
 
 ![Voice Wheel demo showing three wheels and the selection of Thanks!](voicewheel-demo.gif)
 
-*Silent demo using the Voice Wheel interface over a screenshot from theHunter: Call of the Wild. The key prompts are part of the demo. You can name wheels and clips in any language. The app and its built-in guide are currently in Russian.*
+*Silent demo using the Voice Wheel interface over a screenshot from theHunter: Call of the Wild. The key prompts are part of the demo. You can name wheels and clips in any language. The app and all 11 guide steps are available in English and Russian.*
 
 ## Set up your wheels
 
 Create separate wheels for team calls, reactions or quick replies. Each wheel holds **2–12 clips**. Use the controls on the left to edit the wheel and change your shortcuts. The mixer on the right controls your microphone and both playback volumes.
 
-![Voice Wheel settings with a six-slot wheel, audio devices and mixer](voicewheel.png)
+![Voice Wheel settings with a six-slot wheel, audio devices and mixer](en-voicewheel.png)
 
 ## Getting started
 
+**Updating from 1.0.0?** Exit Voice Wheel from the system tray and replace only `VoiceWheel.exe` in your existing folder to keep your wheels and settings.
+
 1. Download **VoiceWheel-Windows-x64.zip** above. Right-click it and select **Extract All**.
-2. Open the extracted folder and run **VoiceWheel.exe**. Keep the other files in the same folder.
-3. Click an empty slot marked **+ Фраза** and choose an MP3 or WAV file. No clips are bundled. Right-click an assigned slot to rename it, replace the file or clear it.
-4. Click **Хау ту юз** for an offline walkthrough with screenshots and arrows. For games that hide the overlay, try borderless windowed mode.
+2. Open the extracted folder and run **VoiceWheel.exe**. Keep the other files in the same folder. Click **English** or **Русский** next to the guide button to switch languages. Your choice is saved automatically.
+3. Click an empty slot marked **+ Clip** and choose an MP3 or WAV file. No clips are bundled. Right-click an assigned slot to rename it, replace the file or clear it.
+4. Click **How to use** for an offline walkthrough with screenshots and arrows. For games that hide the overlay, try borderless windowed mode.
 
 ## Controls
 
@@ -28,18 +30,18 @@ Create separate wheels for team calls, reactions or quick replies. Each wheel ho
 | Play a clip | Hold **2** on the number row, point to a clip, then release **2** |
 | Next wheel | Tap **Tab** while holding the wheel key |
 | Cancel | Press **Esc** or move the pointer back to the center |
-| Change shortcuts | Click **Изменить вызов** for the wheel or **Смена круга** for switching, then press a key |
+| Change shortcuts | Click **Open wheel** for the wheel or **Switch wheel** for switching, then press a key |
 
 ## Discord setup
 
-The VB-CABLE installer is included. If the driver is missing, click **Установить VB-CABLE из архива** in Voice Wheel, choose **Install Driver** and restart Windows. Installation requires administrator access.
+The VB-CABLE installer is included. If the driver is missing, click **Install bundled VB-CABLE** in Voice Wheel, choose **Install Driver** and restart Windows. Installation requires administrator access.
 
 | Where | What to select |
 | --- | --- |
-| Voice Wheel | Choose your headphones, **CABLE Input** and your physical microphone. Enable **Передавать мой голос** to send your voice alongside clips. |
+| Voice Wheel | Choose your headphones, **CABLE Input** and your physical microphone. Enable **Send my voice** to send your voice alongside clips. |
 | Discord → Voice & Video | Set **Input Device** to **CABLE Output** and **Output Device** to your headphones. Try the **Studio** input profile. |
 
-RNNoise filters your microphone only. Before joining a call, use Discord’s mic test to compare a spoken sentence with a clip. Adjust **Фразы в Discord** if clips sound louder or quieter than your voice.
+RNNoise filters your microphone only. Before joining a call, use Discord’s mic test to compare a spoken sentence with a clip. Adjust **Clips in Discord** if clips sound louder or quieter than your voice.
 
 **Microphone access:** While voice forwarding is enabled, apps listening to CABLE Output can receive your microphone audio. Closing the window keeps Voice Wheel running in the system tray. If you quit the app completely, switch Discord back to your physical microphone.
 
@@ -53,7 +55,7 @@ Includes [NAudio](https://github.com/naudio/NAudio), [RNNoise](https://github.co
 
 # Русская версия
 
-**[Скачать Voice Wheel для Windows x64 (ZIP, 3,22 МБ)](https://github.com/popka631-png/VoiceWheel/releases/download/v1.0.0/VoiceWheel-Windows-x64.zip)** · [Все версии](https://github.com/popka631-png/VoiceWheel/releases)
+**[Скачать Voice Wheel для Windows x64 (ZIP, 3,30 МБ)](https://github.com/popka631-png/VoiceWheel/releases/download/v1.1.0/VoiceWheel-Windows-x64.zip)** · [Все версии](https://github.com/popka631-png/VoiceWheel/releases)
 
 Круговое меню для звуковых фраз. Вы слышите фразу в наушниках, а друзья в Discord слышат её вместе с вашим голосом. Громкость фраз для себя и друзей можно настроить отдельно.
 
@@ -77,9 +79,11 @@ Includes [NAudio](https://github.com/naudio/NAudio), [RNNoise](https://github.co
 
 ## Первый запуск
 
+**Обновляетесь с 1.0.0?** Выйдите из Voice Wheel через значок в трее и замените только `VoiceWheel.exe` в прежней папке. Ваши круги и настройки сохранятся.
+
 1. Скачайте ZIP по ссылке выше. Нажмите на архив правой кнопкой мыши и выберите **Извлечь всё**.
 2. Откройте распакованную папку и запустите **VoiceWheel.exe**. Оставьте остальные файлы рядом с программой.
-3. Нажмите **Хау ту юз**. Встроенный гайд со скриншотами и стрелками работает без интернета.
+3. Кнопка **English** или **Русский** рядом с гайдом меняет язык без перезапуска. Выбор сохраняется автоматически. Нажмите **Хау ту юз**. Встроенный гайд со скриншотами и стрелками работает без интернета.
 4. Нажмите на свободный сектор и выберите свой MP3 или WAV. Аудиофайлы в комплект не входят. Щёлкните правой кнопкой по занятому сектору, чтобы переименовать фразу, заменить файл или очистить сектор.
 5. Если в игре не видно меню, попробуйте оконный режим без рамки.
 
